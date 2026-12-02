@@ -1,0 +1,17 @@
+[project]
+name = "cleanup"
+version = "0.1.0"
+description = "Filter healthy Git commits ahead of a base branch and purge faulty branch commits for clean cherry-picking."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+cleanup = "cleanup:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
